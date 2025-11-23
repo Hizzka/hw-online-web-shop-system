@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" type="text/css" href="style.css">
+	<title></title>
+</head>
+<body>
+
+	
+    <input type="checkbox" id="nav-toggle">
+
+    <div class="sidebar">
+        <div class="sidebar-brand">
+            <h2><span class="lab la-pagelines"></span><span> Stall Owners Panel</span></h2>
+        </div>
+
+        <div class="sidebar-menu">
+            <ul>
+                <li>
+                    <a href="" class="active"><span class="las la-igloo"></span><span>Home</span></a>
+                </li>
+                <li>
+                    <a href="stall_owner_products.php"><span class="las la-users"></span><span>Products</span></a>
+                </li>
+                <li>
+                    <a href="stall_owner_assets.php"><span class="las la-users"></span><span>Assets</span></a>
+                </li>
+                <li>
+                    <a href=""><span class="las la-clipboard-list"></span><span>Orders</span></a>
+                </li>
+                <li>
+                    <a href=""><span class="las la-shopping-bag"></span><span>Account</span></a>
+                </li>
+                <li>
+                    <a href="stall_owner_logout.php"><span class="las la-shopping-bag"></span><span>Logout</span></a>
+                </li>
+                
+            </ul>
+        </div>
+        </div>
+
+	<div class="container">
+		<header>
+			<nav>
+				<div class="logo">
+			<h1>Logo</h1>
+		</div>
+		<div class="menu">
+			<ul>
+				<li>home</li>
+				<li>About</li>
+				<li>Contact</li>
+			</ul>
+		</div>
+		<div class="login">
+			<ul>
+				<li onclick="signupToggle()">Signup</li>
+				<li onclick="loginToggle()">Login</li>
+			</ul>
+		</div>	
+			</nav>
+		</header>
+	</div>
+
+	<div class="signup-form">
+		<div class="form">
+			<div class="close" onclick="signupToggle()">&times;</div>
+			<div class="text">
+				<h1>Register Form</h1>
+			</div>
+			<form action="#">
+				<div class="row">
+					<input type="text" placeholder="First name" name="">
+					<input type="text" placeholder="Last name" name="">
+				</div>
+				<input type="email" placeholder="Email" name="">
+				<input type="password" placeholder="Password" name="">
+				<input type="password" placeholder="Confirm Password" name="">
+				<input type="submit" name="" value="Register">
+			</form>
+		</div>
+	</div>
+
+
+	<div class="login-form">
+		<div class="form">
+			<div class="close" onclick="loginToggle()">&times;</div>
+			<div class="text">
+				<h1>Login Form</h1>
+			</div>
+			<form action="#">
+				<input type="email" placeholder="Email" name="">
+				<input type="password" placeholder="Password" name="">
+				<input type="submit" name="" value="Login">
+			</form>
+		</div>
+	</div>
+
+
+<script type="text/javascript">
+	
+	function signupToggle(){
+		var container = document.querySelector('.container');
+		container.classList.toggle('active');
+		var popup = document.querySelector('.signup-form');
+		popup.classList.toggle('active');
+
+	}
+
+	function loginToggle(){
+		var container = document.querySelector('.container');
+		container.classList.toggle('active');
+		var popup = document.querySelector('.login-form');
+		popup.classList.toggle('active');
+
+	}
+</script>
+</body>
+</html>
